@@ -1,0 +1,28 @@
+body {
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: Arial, sans-serif;
+}
+
+header h1, header p {
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+.form-card {
+  max-width: 850px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 10px;
+  opacity: 0.92;
+}
+
+.row, label {
+  margin-top: 10px;
+}
+
+footer {
+  padding: 10px;
+}
+
+()
